@@ -23,7 +23,7 @@ Based on the SAIT PA manual pp. 24-25. Everything runs in the browser. Nothing i
 3. Under **Build and deployment**, set **Source** to *Deploy from a branch*, choose the `main` branch and the `/ (root)` folder, then **Save**.
 4. After a minute or two the site is live at `https://<your-username>.github.io/<repo-name>/`.
 
-Open the page from that address. It will not work when `index.html` is opened directly from disk, because browsers block loading the PDFs that way.
+The blank PDFs are also embedded inside `index.html`, so the form still works if a PDF file is missing from the site.
 
 Note: Pages sites are public. The sheets include a cropped photo from the SAIT manual (Figure 15).
 
